@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+chromadb
+pymupdf
+requests
+sqlite-utils
+python-multipart
